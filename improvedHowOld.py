@@ -22,7 +22,7 @@ if days < 0:
     previousMonth = currentMonth - 1 if currentMonth > 1 else 12
     prevYear = currentYear if currentMonth > 1 else currentYear - 1
     daysInPreviousMonth = calendar.monthrange(prevYear, previousMonth)[1]
-    days +=daysInMonth
+    days += daysInPreviousMonth
 
 
 #Fix months if negative - borrow from previous year

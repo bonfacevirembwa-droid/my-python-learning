@@ -7,5 +7,7 @@ else:
 
 if age >= 13 and age <= 19:
     print("You are a teenager.")
+elif(age<=12):
+    print("You are still a kid ")
 else:
-    print("You are an adult.")
+   print("You are an Adult")
